@@ -3,8 +3,9 @@
 >JAVASCRIPT
 
 ```js
-local().new("nombre", "valor"); //crear un objeto
 const local = require("./smplestorage.module.js")
+
+local().new("nombre", "valor"); //crear un objeto
 
 local().new("nombre", "valor"); //crear un objeto
 
